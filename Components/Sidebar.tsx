@@ -5,7 +5,7 @@ import { categories } from '@/app/Data/Categorie'
 
 export default function Sidebar({ active, Change }) {
   return (
-    <div className="w-56 flex-shrink-0 flex flex-col gap-4">
+    <div className="hidden md:flex w-56 flex-shrink-0 flex-col gap-4">
 
       <div className="card bg-base-200 border border-base-300">
         <div className="card-body p-4 gap-2">
