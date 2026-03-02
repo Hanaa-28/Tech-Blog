@@ -1,26 +1,31 @@
 @import "tailwindcss";
+@plugin "daisyui"{
+   themes: light --default, valentine --prefersdark,aqua,cupcake,sunset,business,caramellatte,dark,winter,dracula;
+ }
+ [data-theme="dark"] {
+  --color-base-100: #060810;
+  --color-base-200: #0f1219;
+  --color-base-300: #1a1f2e;
+  --color-base-content: #e2e8f0;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  --color-primary: #00f5a0;
+  --color-primary-content: #060810;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-secondary: #a855f7;
+  --color-secondary-content: #ffffff;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  --color-accent: #00d4ff;
+  --color-accent-content: #060810;
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  --color-info: #00d4ff;
+  --color-info-content: #060810;
+
+  --color-success: #00f5a0;
+  --color-success-content: #060810;
+
+  --color-warning: #ff6b35;
+  --color-warning-content: #ffffff;
+
+  --color-error: #ff4d6d;
+  --color-error-content: #ffffff;
 }
