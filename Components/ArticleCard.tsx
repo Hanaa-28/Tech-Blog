@@ -12,8 +12,7 @@ const categoryBadge: Record<string, string> = {
 
 export default function ArticleCard({ id, title, author, category, image, content }: Articles) {
   return (
-    <div className="card w-80 bg-base-200 border border-base-300 hover:border-primary hover:-translate-y-2 hover:shadow-lg transition-all duration-300">
-
+<div className="card bg-base-200 border border-base-300 w-full relative z-10">
       <figure className="h-44 overflow-hidden">
         <img
           src={image}
